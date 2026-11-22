@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Ruslan Prakapchuk</title>
+  <id>https://ul.mantike.pro/</id>
+  <link href="https://ul.mantike.pro/" />
+  <link rel="self" href="https://ul.mantike.pro/atom.xml" />
+  <updated>2021-09-27T00:00:00Z</updated>
+  <author>
+    <name>Ruslan Prakapchuk</name>
+  </author>
+  <entry>
+    <title>Dark mode</title>
+    <id>https://ul.mantike.pro/dark-mode.html</id>
+    <link href="https://ul.mantike.pro/dark-mode.html" />
+    <published>2021-09-27T00:00:00Z</published>
+    <updated>2021-09-27T00:00:00Z</updated>
+    <content type="html"><![CDATA[
+      <p>
+        Do I think the dark mode is overrated? I do. Am I going to provide it
+        on my sites and in my software? Yes, it's an excellent litmus test for
+        theming. And when theming is done right, dark mode is easy to support.
+        When it's easy to support, why not do it for the enjoyment of the
+        people who like it then?
+      </p>
+      <p>
+        This site uses
+        <a
+          href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme"
+          >prefers-color-scheme</a
+        >
+        CSS media feature to decide the mode.
+      </p>
+    ]]></content>
+  </entry>
+  <entry>
+    <title>Why plain HTML?</title>
+    <id>https://ul.mantike.pro/why-plain-html.html</id>
+    <link href="https://ul.mantike.pro/why-plain-html.html" />
+    <published>2021-01-13T00:00:00Z</published>
+    <updated>2021-01-13T00:00:00Z</updated>
+    <content type="html"><![CDATA[
+      <p>
+        Today I converted this website into a bunch of manually authored HTML
+        pages, and this is a short reflection on why I did so.
+      </p>
+      <p>
+        You might know I like minimalism and assume this was an ideological
+        act. Quite the contrary, it's utterly pragmatic. I looked at my
+        website as a system to engineer, in the context, and optimised it for
+        building, use and maintenance.
+      </p>
+      <p>
+        Let's start with the ease of use. Using the system in this context
+        mostly means creating new blog entries. Doing it in plain HTML is
+        ridiculously easy in Emacs with emmet and yasnippet. With such setup I
+        don't suffer even a bit in comparison to writing in Markdown or
+        anything else “lightweight”.
+      </p>
+      <p>
+        Maintaining and extending the system is pretty straightforward too.
+        The time sunk into learning, configuring and updating frameworks I
+        used in the past is easily more than any “manual” work I envision in
+        the future for this humble website. I can automate a wide variety of
+        sweeping changes with either simple search &amp; replace or writing an
+        ad hoc AST transformation.
+      </p>
+    ]]></content>
+  </entry>
+</feed>

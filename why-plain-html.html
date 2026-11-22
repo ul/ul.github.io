@@ -4,40 +4,70 @@
     <meta charset="UTF-8" />
     <title>Why plain HTML? | Ruslan Prakapchuk</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="a17t.css" type="text/css" media="screen" />
-    <link rel="stylesheet" href="fonts.css" type="text/css" media="screen" />
-    <link rel="stylesheet" href="styles.css" type="text/css" media="screen" />
+    <meta
+      name="description"
+      content="A short reflection on why this website is a bunch of manually authored HTML pages."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="Why plain HTML?" />
+    <meta
+      property="og:description"
+      content="A short reflection on why this website is a bunch of manually authored HTML pages."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://ul.mantike.pro/why-plain-html.html"
+    />
+    <meta property="og:site_name" content="Ruslan Prakapchuk" />
+    <meta property="article:published_time" content="2021-01-13" />
+    <link rel="canonical" href="https://ul.mantike.pro/why-plain-html.html" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="Ruslan Prakapchuk"
+      href="atom.xml"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="content">
-      <h1>Why plain HTML? <a class="goto-index supra" href="/">⤴</a></h1>
-      <p>
-        Today I converted this website into a bunch of manually authored HTML
-        pages, and this is a short reflection on why did I do so.
-      </p>
-      <p>
-        You might know I like minimalism and assume this was an ideological act.
-        Quite contrary, it's utterly pragmatic. I looked at my website as a
-        system to engineer, in the context, and optimised it for building, use
-        and maintenance.
-      </p>
-      <p>
-        Let's start with the ease of use. Using the system in this context
-        mostly means creating new blog entries. Doing it in plain HTML is
-        ridiculously easy in Emacs with emmet and yasnippet. With such setup I
-        don't suffer even a bit in comparison to writing in Markdown or anything
-        else “lightweight”.
-      </p>
-      <p>
-        Maintaining and extending the system is pretty straightforward too. The
-        time sunk into learning, configuring and updating frameworks I used in
-        the past is easily more than any “manual” work I envision in the future
-        for this humble website. I can automate a wide variety of sweeping
-        changes with either simple search &amp; replace or writing an ad hoc AST
-        transformation.
-      </p>
-      <p><span class="badge ~neutral">2021-01-13</span></p>
+    <main>
+      <nav><a href="/" aria-label="Home">⤴</a></nav>
+      <article>
+        <h1>Why plain HTML?</h1>
+        <p>
+          Today I converted this website into a bunch of manually authored HTML
+          pages, and this is a short reflection on why I did so.
+        </p>
+        <p>
+          You might know I like minimalism and assume this was an ideological
+          act. Quite the contrary, it's utterly pragmatic. I looked at my
+          website as a system to engineer, in the context, and optimised it for
+          building, use and maintenance.
+        </p>
+        <p>
+          Let's start with the ease of use. Using the system in this context
+          mostly means creating new blog entries. Doing it in plain HTML is
+          ridiculously easy in Emacs with emmet and yasnippet. With such setup I
+          don't suffer even a bit in comparison to writing in Markdown or
+          anything else “lightweight”.
+        </p>
+        <p>
+          Maintaining and extending the system is pretty straightforward too.
+          The time sunk into learning, configuring and updating frameworks I
+          used in the past is easily more than any “manual” work I envision in
+          the future for this humble website. I can automate a wide variety of
+          sweeping changes with either simple search &amp; replace or writing an
+          ad hoc AST transformation.
+        </p>
+        <p><time datetime="2021-01-13">2021-01-13</time></p>
+      </article>
     </main>
-    <footer>ᚷᚹᚱ</footer>
+    <footer>
+      <a href="acknowledgements.html">Acknowledgements</a>
+      ᚷᚹᚱ
+    </footer>
   </body>
 </html>

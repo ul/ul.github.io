@@ -2,84 +2,103 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Hello | Ruslan Prakapchuk</title>
+    <title>Ruslan Prakapchuk</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="a17t.css" type="text/css" media="screen" />
-    <link rel="stylesheet" href="fonts.css" type="text/css" media="screen" />
-    <link rel="stylesheet" href="styles.css" type="text/css" media="screen" />
+    <meta
+      name="description"
+      content="Ruslan Prakapchuk is a Principal Software Engineer at Atlassian. Notes, code, experimental music and CV."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="Ruslan Prakapchuk" />
+    <meta
+      property="og:description"
+      content="Principal Software Engineer at Atlassian. Notes, code, experimental music and CV."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ul.mantike.pro/" />
+    <meta property="og:site_name" content="Ruslan Prakapchuk" />
+    <link rel="canonical" href="https://ul.mantike.pro/" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="Ruslan Prakapchuk"
+      href="atom.xml"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="content">
+    <main>
       <h1>Hello</h1>
       <p>
-        My name is Ruslan Prakapchuk.
-        <sup id="note-1-ref"><a href="#note-1">*</a></sup>
+        My name is Ruslan Prakapchuk.<sup
+          ><a id="note-1-ref" href="#note-1" aria-label="Footnote 1">*</a></sup
+        >
+      </p>
+      <p>
+        I'm a Principal Software Engineer at Atlassian, with most of my
+        experience in large-scale frontend architecture.
       </p>
       <p>I appreciate minimalism, experimental music and reliable software.</p>
       <h2>Would you like to...</h2>
-      <table class="table">
-        <tr>
-          <td>read blog</td>
-          <td>
-            <a href="#Archive">Archive</a>
-          </td>
-        </tr>
-        <tr>
-          <td>read code</td>
-          <td>
-            <a href="https://github.com/ul">GitHub</a>
-          </td>
-        </tr>
-        <tr>
-          <td>hear noise</td>
-          <td>
+      <dl class="menu">
+        <div>
+          <dt>read code</dt>
+          <dd><a href="https://github.com/ul">GitHub</a></dd>
+        </div>
+        <div>
+          <dt>hear noise</dt>
+          <dd>
             <a href="https://karusduo.bandcamp.com/releases">Bandcamp</a>,
             <a href="https://soundcloud.com/ruslan-prokopchuk">SoundCloud</a>
-          </td>
-        </tr>
-        <tr>
-          <td>hire me</td>
-          <td>
-            <a href="CV.pdf">CV</a>,
+          </dd>
+        </div>
+        <div>
+          <dt>read notes</dt>
+          <dd><a href="#notes">Notes</a></dd>
+        </div>
+        <div>
+          <dt>hire me</dt>
+          <dd>
+            <a href="Ruslan-Prakapchuk-CV.pdf">CV</a>,
             <a href="https://www.linkedin.com/in/ruslan-prakapchuk/"
               >LinkedIn</a
             >
-          </td>
-        </tr>
-        <tr>
-          <td>get in touch</td>
-          <td><a href="mailto:fer.obbee@gmail.com">fer.obbee@gmail.com</a></td>
-        </tr>
-      </table>
-      <h2 id="Archive">Archive</h2>
-      <ul>
+          </dd>
+        </div>
+        <div>
+          <dt>get in touch</dt>
+          <dd><a href="mailto:fer.obbee@gmail.com">fer.obbee@gmail.com</a></dd>
+        </div>
+      </dl>
+      <h2 id="notes">Notes</h2>
+      <ol>
         <li>
-          <p>
-            <a href="dark-mode.html">Dark mode</a>
-            <span class="badge ~neutral">2021-09-27</span>
-          </p>
+          <a href="dark-mode.html">Dark mode</a>
+          <time datetime="2021-09-27">2021-09-27</time>
         </li>
         <li>
-          <p>
-            <a href="why-plain-html.html">Why plain HTML?</a>
-            <span class="badge ~neutral">2021-01-13</span>
-          </p>
+          <a href="why-plain-html.html">Why plain HTML?</a>
+          <time datetime="2021-01-13">2021-01-13</time>
         </li>
         <li>
-          <p>
-            <a href="sound-garden-manifesto.html">Sound Garden Manifesto</a>
-          </p>
+          <a href="sound-garden-manifesto.html">Sound Garden Manifesto</a>
         </li>
-        <li>
-          <p><a href="acknowledgements.html">Acknowledgements</a></p>
-        </li>
-      </ul>
-      <h6>Footnotes</h6>
-      <p class="support" id="note-1">
-        <sup><a href="#note-1-ref">^</a></sup> I'm also known as Ruslan
-        Pr<mark>o</mark>k<mark>o</mark>pchuk
-      </p>
+      </ol>
+      <section class="footnotes" aria-labelledby="footnotes">
+        <h2 id="footnotes">Footnotes</h2>
+        <p id="note-1">
+          <sup
+            ><a href="#note-1-ref" aria-label="Back to the text">^</a></sup
+          >
+          I'm also known as Ruslan Pr<mark>o</mark>k<mark>o</mark>pchuk
+        </p>
+      </section>
     </main>
-    <footer>ᚷᚹᚱ</footer>
+    <footer>
+      <a href="acknowledgements.html">Acknowledgements</a>
+      ᚷᚹᚱ
+    </footer>
   </body>
 </html>

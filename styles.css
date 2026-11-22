@@ -1,160 +1,260 @@
+/* Fonts: self-hosted subsets, see fonts/ for licences. */
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-display: fallback;
+    src:
+        local("IBM Plex Sans"),
+        local("IBMPlexSans"),
+        url(fonts/plex-sans-latin.woff2) format("woff2");
+    unicode-range:
+        U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+        U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+        U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Greek is here for the list markers. */
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-display: fallback;
+    src:
+        local("IBM Plex Sans"),
+        local("IBMPlexSans"),
+        url(fonts/plex-sans-greek.woff2) format("woff2");
+    unicode-range:
+        U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: italic;
+    font-weight: 400;
+    font-display: fallback;
+    src:
+        local("IBM Plex Sans Italic"),
+        local("IBMPlexSans-Italic"),
+        url(fonts/plex-sans-italic-latin.woff2) format("woff2");
+    unicode-range:
+        U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+        U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+        U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Galdeano";
+    font-style: normal;
+    font-weight: 400;
+    font-display: fallback;
+    src:
+        local("Galdeano Regular"),
+        local("Galdeano-Regular"),
+        url(fonts/galdeano-latin.woff2) format("woff2");
+    unicode-range:
+        U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+        U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+        U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Theme */
+
 :root {
-    --family-primary: "IBM Plex Sans", system-ui, -apple-system,
-        BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
-        "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
-        "Segoe UI Symbol", "Noto Color Emoji";
-    --family-secondary: Galdeano, "IBM Plex Sans", system-ui, -apple-system,
-        BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
-        "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
-        "Segoe UI Symbol", "Noto Color Emoji";
-    --body-line-height: 1.35;
+    color-scheme: light dark;
+
+    --family-primary:
+        "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+    --family-secondary: Galdeano, var(--family-primary);
+
+    --color-background: #f9fafb;
     --color-content: #000000;
+    --color-title: #111827;
+    --color-muted: #374151;
+    --color-fill: #e5e7eb;
+    --color-fill-content: #1f2937;
+    --color-mark: #ffff00;
+    --color-mark-content: #000000;
 }
 
-html,
+/* `screen` keeps print on the light theme. */
+@media screen and (prefers-color-scheme: dark) {
+    :root {
+        --color-background: #172136;
+        --color-content: #ffffff;
+        --color-title: #f9fafb;
+        --color-muted: #e5e7eb;
+        --color-fill: #374151;
+        --color-fill-content: #f3f4f6;
+        --color-mark: #854d0e;
+        --color-mark-content: #ffffff;
+    }
+}
+
+/* Layout */
+
+html {
+    /* 18px at the default browser setting, and scales with it. */
+    font-size: 112.5%;
+}
+
 body {
+    align-items: center;
     background-color: var(--color-background);
-    font-size: 18px;
-    margin: 0;
-    padding: 0;
-}
-
-body {
+    color: var(--color-content);
     display: flex;
     flex-direction: column;
-    align-items: center;
+    font-family: var(--family-primary);
     justify-content: space-between;
+    margin: 0;
     min-height: 100vh;
+    min-height: 100dvh;
 }
 
 main {
-    margin: 0 0.5rem;
-    max-width: 30rem;
+    line-height: 1.5;
+    width: min(30rem, 100% - 1rem);
+}
+
+body > footer {
+    align-items: center;
     display: flex;
     flex-direction: column;
+    margin-top: 2rem;
 }
 
-.content h1,
-.content h2 {
+body > footer a {
+    color: var(--color-muted);
+    font-family: var(--family-secondary);
+    font-size: 0.75rem;
+    padding: 0.4rem 0.75rem;
+}
+
+/* Home link on inner pages; the heading wraps around it. */
+main > nav {
+    color: var(--color-title);
+    float: right;
+    font-family: var(--family-secondary);
+    font-size: 0.875rem;
+    line-height: 1.25;
+    margin: 3.5rem 0 0 1rem;
+}
+
+main > nav a {
+    display: block;
+    text-decoration: none;
+    /* Bigger tap target, same visual footprint. */
+    margin: -0.75rem -0.5rem -0.75rem -0.75rem;
+    padding: 0.75rem 0.5rem 0.75rem 0.75rem;
+}
+
+/* Typography */
+
+h1,
+h2 {
+    color: var(--color-title);
+    font-family: var(--family-secondary);
+    font-size: 1.5rem;
     font-weight: 400;
     letter-spacing: 0.11em;
-    margin-top: 3.5rem;
+    line-height: 1.25;
+    margin: 3.5rem 0 1.5rem;
     text-transform: uppercase;
-    display: flex;
-    justify-content: space-between;
 }
 
-.content h1 {
-    font-size: 1.5rem;
-}
-
-.content h2 {
+h2 {
     font-size: 1.3rem;
+    margin-top: 3.25rem;
 }
 
-.content table td,
-.content ul {
-    padding-left: 0;
+p {
+    margin: 1.5rem 0;
 }
 
-.content ul {
+a {
+    color: inherit;
+}
+
+mark {
+    background-color: var(--color-mark);
+    color: var(--color-mark-content);
+}
+
+sup {
+    line-height: 0;
+}
+
+sup a {
+    /* Bigger tap target, same visual footprint. */
+    margin: -0.6rem;
+    padding: 0.6rem;
+}
+
+time {
+    background-color: var(--color-fill);
+    border-radius: 0.25rem;
+    color: var(--color-fill-content);
+    display: inline-block;
+    font-family: var(--family-secondary);
+    font-size: 0.75rem;
+    padding: 1px 0.25rem;
+    vertical-align: middle;
+}
+
+ol {
     list-style-type: lower-greek;
+    margin: 1.75rem 0;
+    padding-left: 1.5rem;
 }
 
-.content ul:not(:first-child) {
-    margin-top: 0;
+li + li {
+    margin-top: 1rem;
 }
 
-.content ul li {
-    margin-left: -0.5rem;
+dl {
+    margin: 1.5rem 0;
 }
 
-.content h1 a:not(.button):not(.portal).goto-index {
-    text-decoration: none;
+dd {
+    margin: 1rem 0 1rem 2.2rem;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --color-content: #ffffff;
+/* Components */
 
-        --color-neutral-900: #f9fafb;
-        --color-neutral-800: #f3f4f6;
-        --color-neutral-700: #e5e7eb;
-        --color-neutral-600: #d1d5db;
-        --color-neutral-500: #9ca3af;
-        --color-neutral-400: #6b7280;
-        --color-neutral-300: #4b5563;
-        --color-neutral-200: #374151;
-        --color-neutral-100: #1f2937;
-        --color-neutral-50: #172136;
-        --color-neutral-000: #0b0f18;
+.menu {
+    font-family: var(--family-secondary);
+}
 
-        --color-critical-900: #fef2f2;
-        --color-critical-800: #fee2e2;
-        --color-critical-700: #fecaca;
-        --color-critical-600: #fca5a5;
-        --color-critical-500: #f87171;
-        --color-critical-400: #ef4444;
-        --color-critical-300: #dc2626;
-        --color-critical-200: #b91c1c;
-        --color-critical-100: #991b1b;
-        --color-critical-50: #7f1d1d;
-        --color-critical-000: #441313;
+.menu div {
+    display: grid;
+    grid-template-columns: 34.6% 1fr;
+    padding: 0.5rem 0;
+}
 
-        --color-warning-900: #fffbeb;
-        --color-warning-800: #fef3c7;
-        --color-warning-700: #fde68a;
-        --color-warning-600: #fcd34d;
-        --color-warning-500: #fbbf24;
-        --color-warning-400: #f59e0b;
-        --color-warning-300: #d97706;
-        --color-warning-200: #b45309;
-        --color-warning-100: #92400e;
-        --color-warning-50: #783900;
-        --color-warning-000: #411e01;
+.menu dt,
+.menu dd {
+    margin: 0;
+}
 
-        --color-positive-900: #f0fdf4;
-        --color-positive-800: #dcfce7;
-        --color-positive-700: #bbf7d0;
-        --color-positive-600: #86efac;
-        --color-positive-500: #4ade80;
-        --color-positive-400: #22c55e;
-        --color-positive-300: #16a34a;
-        --color-positive-200: #15803d;
-        --color-positive-100: #166534;
-        --color-positive-50: #14532d;
-        --color-positive-000: #0f2e1b;
+.footnotes {
+    color: var(--color-muted);
+    font-family: var(--family-secondary);
+    font-size: 0.75rem;
+    margin-top: 3.25rem;
+}
 
-        --color-info-900: #eff6ff;
-        --color-info-800: #dbeafe;
-        --color-info-700: #bfdbfe;
-        --color-info-600: #93c5fd;
-        --color-info-500: #60a5fa;
-        --color-info-400: #3b82f6;
-        --color-info-300: #2563eb;
-        --color-info-200: #1d4ed8;
-        --color-info-100: #1e40af;
-        --color-info-50: #1e3a8a;
-        --color-info-000: #14244e;
+.footnotes h2 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: normal;
+    margin: 0;
+    text-transform: none;
+}
 
-        --color-urge-900: #f5f3ff;
-        --color-urge-800: #ede9fe;
-        --color-urge-700: #ddd6fe;
-        --color-urge-600: #c4b5fd;
-        --color-urge-500: #a78bfa;
-        --color-urge-400: #8b5cf6;
-        --color-urge-300: #7c3aed;
-        --color-urge-200: #6d28d9;
-        --color-urge-100: #5b21b6;
-        --color-urge-50: #4c1d95;
-        --color-urge-000: #240e44;
-    }
-
-    .light-only {
-        display: none;
-    }
-
-    .dark-only {
-        display: initial;
-    }
+.footnotes p {
+    margin-bottom: 0;
 }
