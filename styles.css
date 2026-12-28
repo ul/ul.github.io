@@ -205,6 +205,13 @@ time {
     vertical-align: middle;
 }
 
+small {
+    color: var(--color-muted);
+    font-family: var(--family-secondary);
+    font-size: 0.75rem;
+    vertical-align: middle;
+}
+
 ol {
     list-style-type: lower-greek;
     margin: 1.75rem 0;
