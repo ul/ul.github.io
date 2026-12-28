@@ -4,10 +4,221 @@
   <id>https://ul.mantike.pro/</id>
   <link href="https://ul.mantike.pro/" />
   <link rel="self" href="https://ul.mantike.pro/atom.xml" />
-  <updated>2021-09-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author>
     <name>Ruslan Prakapchuk</name>
   </author>
+  <entry>
+    <title>Clay shaping</title>
+    <id>https://ul.mantike.pro/clay-shaping.html</id>
+    <link href="https://ul.mantike.pro/clay-shaping.html" />
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <content type="html"><![CDATA[
+      <p>
+        Lately I've been building medium-sized projects with coding agents,
+        and it has been going well. One phrase keeps coming to mind for how it
+        feels: clay shaping. I want to find out how much of that is true,
+        because a metaphor can feel right and still teach the wrong habits.
+      </p>
+      <p>
+        The words we already have don't describe it. We say software is built,
+        so we talk about architects, foundations and scaffolding. That
+        vocabulary comes from a trade where concrete sets, and where changing
+        your mind after the pour means a jackhammer. You plan first because
+        mistakes are expensive.
+      </p>
+      <p>
+        Not everyone worked that way. Agile teams set out to
+        <a href="https://agilemanifesto.org/principles.html"
+          >welcome change</a
+        >
+        even late in a project, and Extreme Programming bet that tests,
+        continuous integration and refactoring could
+        <a href="https://martinfowler.com/articles/designDead.html"
+          >keep change cheap</a
+        >
+        enough for a design to grow as you went. That still wasn't working in
+        clay in the sense I mean here. XP grew software in small steps, each
+        one working and tested before the next, so the whole took shape
+        gradually. Agents don't make anyone Agile, since you can still plan
+        everything up front or never show the work to the people who'll use
+        it. But Agile with agents does take a different shape than Agile
+        without them, because the whole comes first.
+      </p>
+      <p>
+        Working with an agent falls into two halves. First a rough shape of
+        the whole thing appears, quickly and cheaply. Then comes a slow,
+        meticulous stretch of going over particular parts until they have the
+        detail they need. Clay describes both halves, and if you want a
+        high-quality product, the second one matters more.
+      </p>
+      <h2>A new kind of rough</h2>
+      <p>
+        A rough version used to be rough in obvious ways. It was a sketch, or
+        one thin slice, or a prototype with half the buttons dead. The gaps
+        showed you what was left to do.
+      </p>
+      <p>
+        The rough shape an agent gives you has few visible gaps. It's whole,
+        it runs, and it may already have error messages and a settings page.
+        What's rough about it is that every part has been done to about the
+        same ordinary standard, and nobody has decided yet which parts deserve
+        better. It's less like a drawing of a head than like a head blocked
+        out in clay: it already has the volume of the finished thing, and you
+        can walk around it.
+      </p>
+      <p>
+        That changes what a first version is for. Most of us are better at
+        noticing what's wrong than at specifying what's right, and now there's
+        something whole to notice things about. If the big form is wrong, this
+        is the time to squash it and start again, because so little has been
+        spent on it.
+      </p>
+      <h2>Working the right parts</h2>
+      <p>
+        Then the pace changes. You push, step back, turn the piece and push
+        again. Clay goes on as easily as it comes off, which separates it from
+        marble, where every cut is final. Donald Schön described design as a
+        <a href="https://hci.stanford.edu/publications/bds/9-schon.html"
+          >conversation with the materials</a
+        >: you make a move, the material answers, and the answer changes your
+        next move. Code has always answered back, but each move used to cost
+        enough that most of us saved them up. Now you can make ten passes over
+        one screen, including some just to see what happens.
+      </p>
+      <p>
+        The craft is in choosing where. Once the proportions of a portrait are
+        right, the likeness comes down to a few places, often around the eyes
+        and mouth, and the back of the head can stay rough. Products are
+        similar. The first minute of use, the thing people do fifty times a
+        day, the failure that would lose someone's work: these repay pass
+        after pass. Much of the rest can stay as the agent left it, as long as
+        you've looked at it and decided so.
+      </p>
+      <p>
+        The order is easy to get wrong, though. A first try at a detail now
+        costs no more than a change to the whole form, so you can spend an
+        afternoon on the eyelids while the skull is the wrong shape. The agent
+        will happily help you do it.
+      </p>
+      <h2>What the hands can't feel</h2>
+      <p>
+        Choosing the right parts depends on feeling which ones are weak, and
+        this is where the metaphor starts to strain. A potter's fingers are on
+        the clay the whole time, and they notice the wall getting thin before
+        the eyes do. That knowledge comes free, as a side effect of the work.
+        When an agent does the work, you lose the side effect. You see the
+        surface: the app runs, the tests pass, the diff looks reasonable. To
+        learn how thick the wall is, you have to ask.
+      </p>
+      <p>
+        Many potters are taught that air bubbles make pots explode in the
+        kiln. That turns out to be
+        <a
+          href="https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Techno-File-Air-Bubble-Myth"
+          >a myth</a
+        >. What bursts a pot is water that never dried out and turns to steam,
+        and a bubble matters mostly because it can keep that water in. The
+        danger is a wet spot inside a piece everyone thought was dry.
+      </p>
+      <p>
+        Software has wet spots too: code that works, looks like everything
+        around it, and that nobody has understood yet. It stays quiet until
+        the heat comes on, as load, or an odd input, or the first change that
+        depends on it. The remedy is to put touch back on purpose. Read the
+        part of the diff you're unsure about, ask why it was done that way,
+        break something and see whether a test notices. Beginners at the wheel
+        are sometimes told to
+        <a href="https://onemangoman.github.io/webproject"
+          >slice a pot open</a
+        >
+        to see how even the walls are. We can do the same and still keep the
+        pot.
+      </p>
+      <h2>Clay with habits</h2>
+      <p>
+        The other strain is that clay isn't supposed to have ideas. An agent
+        fills in whatever you leave unsaid, and it fills it in with the usual:
+        the usual structure, the usual names, the usual look. For most of the
+        rough shape that's a gift, because most of any product should be
+        ordinary. In the few parts that decide its quality, it's what you're
+        working against. Those parts are good because somebody chose something
+        more particular.
+      </p>
+      <p>
+        Clay has a mild version of this. Potters call it
+        <a
+          href="https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Techno-File-Clay-Memory"
+          >memory</a
+        >: clay pushed into a new shape tends to drift back towards an earlier
+        one as it dries. How much depends on the clay, and
+        <a
+          href="https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Techno-File-Clay-Body-Shopping"
+          >porcelain is known for it</a
+        >. Models have their own habits in the same way, and you have to learn
+        the one you're working with. Their pull is stronger than clay's,
+        though: get a detail right in passing, and three changes later the
+        ordinary version may be back.
+      </p>
+      <h2>What holds it up</h2>
+      <p>
+        A detail you worked hard for needs something to hold it. Press on one
+        side of a soft figure and the other side moves, which is a problem
+        when you want to rework one part and leave the rest alone. Large or
+        heavy pieces get an
+        <a
+          href="https://human.libretexts.org/Courses/University_of_the_Pacific/Ceramics/13%3A_Advanced_Sculptural_Techniques_in_Ceramics/13.03%3A_Incorporating_Hard_Armatures"
+          >armature</a
+        >, a rigid frame inside that carries the weight and keeps the rest
+        from shifting while you work.
+      </p>
+      <p>
+        In software the armature is whatever the agent can't casually push out
+        of place: types, tests, module boundaries, a few decisions written
+        down. It goes in early and sets the pose, and it grows as you settle
+        details you don't want to lose. Cheap changes don't remove the need
+        for design up front. They shrink it to the few things that have to be
+        stiff.
+      </p>
+      <p>
+        I suspect this is why medium-sized projects feel so good. They have
+        enough mass to be worth shaping, and a light frame still holds them
+        up.
+      </p>
+      <h2>When to fire it</h2>
+      <p>
+        Clay that has only dried can be soaked and worked again. Once it has
+        been fired,
+        <a href="https://digitalfire.com/glossary/dehydration"
+          >it can't go back</a
+        >. Software has both states, and they're easy to confuse. Code that's
+        left alone stiffens, because people forget how it goes. That's only
+        drying, and an agent and some patience will usually soften it.
+      </p>
+      <p>
+        Stored data, public APIs and the habits people form around your
+        product are fired. Changing them breaks something for someone, and
+        agents haven't altered that. So the time for one more slow look at the
+        parts that matter is just before they harden.
+      </p>
+      <h2>What I'd keep of it</h2>
+      <p>
+        I'm keeping the phrase, with two corrections. Some of the hands are no
+        longer mine, so I have to go and look at what they did. And this clay
+        has habits of its own, so a detail I care about needs something to
+        hold it.
+      </p>
+      <p>
+        What's left is something a sculptor would recognise. The rough shape
+        comes so fast and looks so complete that it's easy to mistake it for
+        the work, when it's the lump the work starts from. From there you see
+        the whole form, find the few places that decide whether it's good, and
+        go over those until they are. That part is still slow, and I think
+        it's where the quality comes from.
+      </p>
+    ]]></content>
+  </entry>
   <entry>
     <title>Dark mode</title>
     <id>https://ul.mantike.pro/dark-mode.html</id>
